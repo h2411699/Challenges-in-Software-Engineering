@@ -5,10 +5,10 @@
 int calculaor(int a, char *op, int b){
 
     if(strcmp(op, "+") == 0){
+        return a + b;
     }
 }
 
 int main(void){
-
     assert(calculaor(3,"+",5) == 8);
 }
