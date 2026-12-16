@@ -8,6 +8,9 @@ int calculaor(int a, char *op, int b){
         return a + b;
         a
         a
+        b
+        c
+        d
     }
 }
 
