@@ -6,6 +6,8 @@ int calculaor(int a, char *op, int b){
 
     if(strcmp(op, "+") == 0){
         return a + b;
+        a
+        a
     }
 }
 
